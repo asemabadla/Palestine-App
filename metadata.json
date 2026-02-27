@@ -1,0 +1,9 @@
+{
+  "name": "Remix: Palestine - Social News Platform",
+  "description": "A production-grade social media and news platform focused on Palestine, featuring AI-driven news aggregation, real-time messaging, and a secure donation system.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
